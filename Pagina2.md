@@ -1,4 +1,4 @@
-Welcome to the Projecte-I wiki!
+Pagina2
 
 Link to [feature map](Pagina2)
 
